@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/Zxwmwmwm/BlockFlow-LL-Android"
+version = "1.4.21"
+
+[info]
+name = "BlockFlow"
+description = "Animates placed blocks as they land, adds placement particles, and shakes blocks when you punch them."
+tags = ["visual", "utility"]
+logo = "https://raw.githubusercontent.com/Zxwmwmwm/BlockFlow-LL-Android/v1.4.21/assets/icon.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/BlockFlow.mcmod"]
